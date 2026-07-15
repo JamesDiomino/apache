@@ -2,13 +2,13 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  */
 
-package com.mycompany.leyva_program;
+package com.mycompany.Diomino_program;
 import java.util.Scanner;
 /**
  *
  * @author CL2-PC
  */
-public class Leyva_program {
+public class Diomino_program {
 
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
